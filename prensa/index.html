@@ -1,0 +1,142 @@
+<!doctype html>
+<!-- Página de prensa (dossier): ficha, descripción, tráiler e imágenes para periodistas y creadores de contenido.
+     Los vídeos (trailer-es.mp4, trailer-en.mp4) salen de tienda/montaje.js comprimidos para la web (ver tienda/MARKETING.md). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prensa · ¡A las Trincheras! · Hold the Trench!</title>
+<meta name="description" content="Dossier de prensa de ¡A las Trincheras! (Hold the Trench!): ficha, tráiler, capturas y contacto.">
+<meta name="theme-color" content="#14170f">
+<link rel="icon" href="../icons/icono-192.png">
+<meta property="og:title" content="Prensa · ¡A las Trincheras! · Hold the Trench!">
+<meta property="og:image" content="../img/portada-es.png">
+<style>
+@font-face { font-family: "Saira Stencil One"; src: url(../fuentes/saira-stencil-one-400-latin.woff2) format("woff2"); }
+@font-face { font-family: "Saira Stencil One"; src: url(../fuentes/saira-stencil-one-400-latin-ext.woff2) format("woff2"); unicode-range: U+0100-024F, U+00A1, U+00BF; }
+@font-face { font-family: "Saira Condensed"; font-weight: 500; src: url(../fuentes/saira-condensed-500-latin.woff2) format("woff2"); }
+@font-face { font-family: "Saira Condensed"; font-weight: 500; src: url(../fuentes/saira-condensed-500-latin-ext.woff2) format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Saira Condensed"; font-weight: 700; src: url(../fuentes/saira-condensed-700-latin.woff2) format("woff2"); }
+@font-face { font-family: "Saira Condensed"; font-weight: 700; src: url(../fuentes/saira-condensed-700-latin-ext.woff2) format("woff2"); unicode-range: U+0100-024F; }
+:root { --bg: #14170f; --panel: #1c1d14; --paper: #efe3c2; --khaki: #c9bd98; --brass: #e0a82e; --line: #3a3a2a; }
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; color: var(--paper); font: 500 19px/1.5 "Saira Condensed", system-ui, sans-serif; }
+a { color: var(--brass); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 14px 0 0; }
+.back { font-weight: 700; text-decoration: none; letter-spacing: .06em; text-transform: uppercase; font-size: 15px; }
+.lang { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 15px; background: none; border: 2px solid var(--khaki); color: var(--khaki); padding: 6px 14px; cursor: pointer; }
+.eyebrow { color: var(--brass); font-weight: 700; letter-spacing: .2em; text-transform: uppercase; font-size: 15px; margin: 26px 0 0; }
+h1 { font: 400 clamp(36px, 6vw, 56px)/1.05 "Saira Stencil One", sans-serif; margin: 8px 0 18px; }
+h2 { font: 700 15px "Saira Condensed", sans-serif; letter-spacing: .2em; text-transform: uppercase; color: var(--brass); margin: 42px 0 14px; }
+.grid { display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 28px; }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+dl { margin: 0; background: var(--panel); border-left: 4px solid var(--brass); padding: 14px 16px; }
+dt { color: var(--brass); font-weight: 700; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; margin-top: 10px; }
+dt:first-child { margin-top: 0; }
+dd { margin: 0; }
+p { margin: 0 0 14px; }
+.body p { color: var(--khaki); }
+.body p:first-child { color: var(--paper); font-size: 21px; }
+ul.feats { margin: 0; padding-left: 1.1em; color: var(--khaki); }
+ul.feats b { color: var(--paper); }
+video { display: block; width: 100%; height: auto; border: 3px solid var(--line); background: #000; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.shots a { display: block; }
+.shots img { display: block; width: 100%; height: auto; border: 2px solid var(--line); }
+.note { color: var(--khaki); font-size: 16px; }
+footer { margin: 52px 0 28px; padding-top: 18px; border-top: 2px solid var(--line); color: var(--khaki); font-size: 16px; }
+html:not([lang="en"]) [data-l="en"], html[lang="en"] [data-l="es"] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="back" href="../"><span data-l="es">← Inicio</span><span data-l="en">← Home</span></a>
+    <button class="lang" id="lang" type="button"><span data-l="es">English</span><span data-l="en">Español</span></button>
+  </header>
+
+  <p class="eyebrow"><span data-l="es">Dossier de prensa</span><span data-l="en">Press kit</span></p>
+  <h1><span data-l="es">¡A las Trincheras!</span><span data-l="en">Hold the Trench!</span></h1>
+
+  <div class="grid">
+    <dl>
+      <dt><span data-l="es">Desarrollo</span><span data-l="en">Developer</span></dt>
+      <dd><span data-l="es">Daniel Fernández Martín, desarrollador independiente (España)</span><span data-l="en">Daniel Fernández Martín, solo indie developer (Spain)</span></dd>
+      <dt><span data-l="es">Lanzamiento</span><span data-l="en">Release</span></dt>
+      <dd><span data-l="es">Diciembre de 2026</span><span data-l="en">December 2026</span></dd>
+      <dt><span data-l="es">Plataformas</span><span data-l="en">Platforms</span></dt>
+      <dd><span data-l="es">iPhone y iPad (App Store). Android, próximamente.</span><span data-l="en">iPhone and iPad (App Store). Android coming soon.</span></dd>
+      <dt><span data-l="es">Modelo</span><span data-l="en">Business model</span></dt>
+      <dd><span data-l="es">Pago único. Sin anuncios ni compras dentro de la app.</span><span data-l="en">One-time purchase. No ads, no in-app purchases.</span></dd>
+      <dt><span data-l="es">Idiomas</span><span data-l="en">Languages</span></dt>
+      <dd><span data-l="es">Español e inglés (textos y voces)</span><span data-l="en">English and Spanish (text and voice)</span></dd>
+      <dt><span data-l="es">Género</span><span data-l="en">Genre</span></dt>
+      <dd><span data-l="es">Estrategia, defensa por carriles</span><span data-l="en">Strategy, lane defence</span></dd>
+      <dt><span data-l="es">Enlaces</span><span data-l="en">Links</span></dt>
+      <dd><a href="https://apps.apple.com/app/id6829143897">App Store</a></dd>
+    </dl>
+
+    <div class="body">
+      <div data-l="es">
+        <p>Un juego de defensa por carriles ambientado en el frente occidental, de las playas de Normandía en junio de 1944 a los Alpes en mayo de 1945.</p>
+        <p>El jugador coloca fusileros, ametralladoras, bazucas, carros Sherman y artillería para aguantar oleadas de infantería, blindados, aviones y barcos. Cada misión está basada en una batalla real y empieza con un mapa del frente y un informe ilustrado; al ganarla llega la carta de uno de los siete soldados que siguen la campaña.</p>
+        <p>Lo ha hecho una sola persona, con pixel art propio, música original y narración de noticiario de época.</p>
+      </div>
+      <div data-l="en">
+        <p>A lane-defence game set on the Western Front, from the Normandy beaches in June 1944 to the Alps in May 1945.</p>
+        <p>Players deploy riflemen, machine guns, bazookas, Sherman tanks and artillery to hold off waves of infantry, armour, aircraft and boats. Every mission is based on a real battle and opens with a map of the front and an illustrated briefing; winning it brings a letter from one of the seven soldiers who follow the campaign.</p>
+        <p>Made by a single developer, with original pixel art, original music and period newsreel narration.</p>
+      </div>
+      <h2 style="margin-top:22px"><span data-l="es">Lo más destacado</span><span data-l="en">Highlights</span></h2>
+      <ul class="feats">
+        <li data-l="es"><b>40 misiones</b> basadas en batallas reales, de Normandía a los Alpes</li>
+        <li data-l="en"><b>40 missions</b> based on real battles, from Normandy to the Alps</li>
+        <li data-l="es"><b>22 unidades, 32 enemigos y 7 jefes</b>, en tierra, mar y aire</li>
+        <li data-l="en"><b>22 units, 32 enemies and 7 bosses</b> on land, at sea and in the air</li>
+        <li data-l="es"><b>Batallas de noche</b> con bengalas y reflectores, nieve, niebla y crecidas</li>
+        <li data-l="en"><b>Night battles</b> with flares and searchlights, snow, fog and floods</li>
+        <li data-l="es"><b>Cartas desde el frente</b> y noticiarios al final de cada capítulo</li>
+        <li data-l="en"><b>Letters from the front</b> and a newsreel at the end of every chapter</li>
+        <li data-l="es"><b>Fases de bonus</b>, retos diarios y semanales, modo sin fin y dificultad Veterano</li>
+        <li data-l="en"><b>Bonus stages</b>, daily and weekly challenges, endless mode and Veteran difficulty</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2><span data-l="es">Tráiler</span><span data-l="en">Trailer</span></h2>
+  <video id="trailer" controls preload="metadata" playsinline poster="../img/portada-es.png"></video>
+  <p class="note"><span data-l="es">¿Necesitas el vídeo en 1080p o en vertical? Escríbenos.</span><span data-l="en">Need the video in 1080p or vertical format? Get in touch.</span></p>
+
+  <h2><span data-l="es">Imágenes</span><span data-l="en">Images</span></h2>
+  <p class="note"><span data-l="es">Puedes usarlas libremente para hablar del juego. Toca una para abrirla a tamaño completo.</span><span data-l="en">Free to use when covering the game. Tap one to open it at full size.</span></p>
+  <div class="shots" id="shots"></div>
+
+  <h2><span data-l="es">Contacto</span><span data-l="en">Contact</span></h2>
+  <p><span data-l="es">Para entrevistas, códigos de prensa o cualquier consulta:</span><span data-l="en">For interviews, press codes or any questions:</span>
+    <a href="mailto:daniel.fernandezmartin87@gmail.com">daniel.fernandezmartin87@gmail.com</a></p>
+
+  <footer>© 2026 Daniel Fernández Martín.</footer>
+</div>
+<script>
+const SHOTS = ['portada', '02', '03', '04', '05', '06', '07'];
+function setLang(l) {
+  document.documentElement.lang = l;
+  document.getElementById('shots').innerHTML = SHOTS.map(n => {
+    const src = n === 'portada' ? '../img/portada-' + l + '.png' : '../img/' + l + '-' + n + '.jpg';
+    return '<a href="' + src + '" target="_blank" rel="noopener"><img loading="lazy" src="' + src + '" alt=""></a>';
+  }).join('');
+  const v = document.getElementById('trailer');
+  v.src = 'trailer-' + l + '.mp4';
+  v.poster = '../img/portada-' + l + '.png';
+  try { localStorage.setItem('trinchera.lang', l); } catch (e) {}
+}
+let start = 'es';
+try { start = localStorage.getItem('trinchera.lang') || ((navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en'); } catch (e) {}
+if (location.hash === '#en' || location.hash === '#es') start = location.hash.slice(1);
+setLang(start);
+document.getElementById('lang').addEventListener('click', () => setLang(document.documentElement.lang === 'es' ? 'en' : 'es'));
+</script>
+</body>
+</html>
